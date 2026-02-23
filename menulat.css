@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*{
+    margin:0;
+    padding: 0;
+    font-family:  "Playfair Display", serif;
+    box-sizing: border-box;
+}
+html{
+    height: 300vh;
+    width: 150vw;
+}
+body{
+    height: 100vh;
+}
+main{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    flex-direction:row;
+
+}
+.menu-lateral{
+    width: 72px;
+    height: 100%;
+    padding: 20px;
+    background: #25ab;
+    border-right: 4px solid #eb0422;
+    overflow: hidden;
+    position:fixed;
+    top:0;
+    left: 0;
+    transition:1s ease;
+}
+.menu-lateral.expandir{
+    width: 300px;
+}
+.btn-expan{
+    width: 100%;
+    padding-left: 10%;
+}
+.btn-expan  i{
+    font-size:30px;
+    color:#fff;
+    margin-bottom:10px;
+    cursor:pointer;
+   
+}
+ul{
+    height: 100%;
+    list-style: none;
+}
+.item-menu span i{
+    padding: 10px;
+    font-size:30px;
+    color:#fff;
+}
+ul li.item-menu{
+    width: 100%;
+    transition:1s ease;
+}
+ul li.ativo{
+    background: #ef05a5;
+   
+}
+ul li.item-menu:hover{
+    background:#ef05a5;
+}
+ul li.item-menu a{
+    color:#fff;
+    text-decoration:none;
+    font-size:20px;
+    padding: 20px 4%;
+    display: flex;
+    margin-bottom: 30px;
+}
+
