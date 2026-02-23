@@ -1,0 +1,137 @@
+::-webkit-scrollbar{
+    width: 20px;
+}
+::-webkit-scrollbar-track{
+    background-color: #888;
+}
+::-webkit-scrollbar-button{
+    background-color: #333;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #bbb;
+}
+::-webkit-scrollbar-thumb:hover{
+    background-color: rgba(247, 8, 247, 0.785);
+
+}
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x:hidden;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: linear-gradient(45deg, white, orange);
+}
+.container{
+    max-width: 90%;
+    height: 100vh;
+    padding: 12px;
+    border:4px solid #000;
+    box-shadow: 2px 10px 10px 2px rgba(0,0,0,0.5);
+    border-radius:10px;
+    margin-top:50px;
+    background-image: url('imagens/fig01.jpg');
+    background-position:center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    cursor:pointer;
+    transition: border 0.5s ease;
+}
+.container:focus{
+    border: red;
+}
+.section-one{
+    position:relative;
+    padding:22px 30px;
+    border:4px outset #c8c8c8;
+    box-shadow: 0px 10px 10px 0px rgba(0,0,0,0.5);
+    height:400px;
+    border-radius:12px;
+    margin:20px;
+    background:#f4f4f4;
+}
+.section-one h2{
+    font-size:40px;
+    font-weight: bold;
+    color:rgb(13, 13, 104);
+}
+.section-one p{
+    text-align: justify;
+    font-size:25px;
+    font-style:normal;
+    letter-spacing:6px;
+    padding: 15px;
+    color:brown;
+    
+}
+.section-two{
+    position:relative;
+    padding:22px 30px;
+    border:4px outset #c8c8c8;
+    box-shadow: 0px 10px 10px 0px rgba(0,0,0,0.5);
+    height:400px;
+    margin:20px;
+    border-radius:12px;
+    background:#f4f4f4;
+}
+.section-two h2{
+    font-size:40px;
+    font-weight: bold;
+    color:rgb(13, 13, 104);
+}
+.section-two p{
+    text-align: justify;
+    font-size:25px;
+    font-style:normal;
+    letter-spacing:6px;
+    padding: 15px;
+    color:brown;
+}
+.background{
+    padding: 22px 30px;
+    height: 500px;
+    border: 4px outset #c8c8c8;
+    box-shadow: 0px 10px 10px 0px rgba(0,0,0,0.5);
+    border-radius:12px;
+    margin:20px;
+    transition:border 0.5s ease;
+    
+}
+#figure01{
+    background-image:url('imagens/city02.jpg');
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    cursor:pointer;
+}
+#figure02{
+    background-image: url('imagens/city03.jpg');
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    cursor:pointer;
+}
+#figure03{
+    background-image: url('imagens/city04.jpg');
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    cursor:pointer;
+}
+.image{
+    position:absolute;
+    bottom:20px;
+    left:90%;
+    width: 90px;
+    height: 90px;
+    cursor:pointer;
+}
+
+
+

@@ -1,0 +1,94 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #222;
+}
+#container{
+    width: 500px;
+    height: 500px;
+    border:2px outset #ccc;
+    border-radius:15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:15px;
+    background:#444;
+}
+#title{
+    color:#fff;
+    font-size: bold;
+    margin-bottom:10px;   
+}
+#password_container{
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    justify-content: space-between;
+    background:#222;
+    color:#fff;
+    border-radius:8px;
+    padding: 8px 18px;   
+}
+#password{
+    font-size:15px;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow: ellipsis;
+}
+#copy{
+    background-color: transparent;
+    border:none;
+    color:green;
+    height: 40px;
+    width: 40px;
+    font-size: 16px;
+    cursor:pointer;
+}
+#password_item{
+    display: flex;
+    flex-direction: column;
+    gap:8px;
+    width:400px;
+    border-radius: 10px;
+}
+.item{
+    display: flex;
+    gap:14px;
+    color:#fff;
+    font-size:18px;
+}
+#size{
+    width: 60px;
+    border:1px solid #000;
+    text-align: center;
+    border-radius:5px;
+    color:green;
+    font-weight: bold;
+}
+#size:focus{
+    outline:2px solid green;
+}
+#generate{
+    background:green;
+    margin-top:12px;
+    padding: 10px 0px;
+    font-size:16px;
+    border-radius:5px;
+    font-weight: bold;
+    cursor:pointer;
+    color:#ddd;
+
+}
+#password:focus{
+    outline:4px solid green;
+}
+
+

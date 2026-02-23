@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="modal.css">
+</head>
+<body>
+
+    <button class="open-modal" data-modal="modal-1">
+        Abrir Modal
+    </button>
+
+    <dialog id="modal-1">
+        <form action="#">
+                <div class="modal-header">
+                    <h1 class="modal-title">
+                        Entrar no Modal
+                    </h1>
+                </div>
+        
+            <button class="close-modal" data-modal="modal-1" type="button">
+                X
+            </button>
+
+            <div class="modal-body">
+                <div class="input-group">
+                    <label for="email">
+                        E-mail
+                    </label>
+                    <input type="email" name="email" id="email" placeholder="nome@gmail.com">
+                </div>
+            </div>
+
+            <div class="modal-body">
+                <div class="input-group">
+                    <label for="senha">
+                        Senha
+                    </label>
+                    <input type="senha" name="senha" id="senha" placeholder="*********">
+                </div>
+            </div>
+
+            <div class="password-options">
+                <div class="remember-password">
+                    <input type="checkbox" name="remember-password" id="remember-password">
+                    <label for="remember-password">Lembrar a Senha</label>
+                </div>
+
+                <a href="#" class="forgot">Esquecer a Senha</a>
+            </div>
+
+            <button id="login-button">
+                Login
+            </button>
+
+            <div class="register">
+                <span>Não Registrado</span>
+                <a href="#">
+                    Faça Login Aqui
+                </a>
+            </div>    
+        </form>
+    </dialog>
+
+    <script src="modal.js"></script>
+
+</body>
+</html>

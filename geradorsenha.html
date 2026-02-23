@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas</title>
+    <link rel="stylesheet" href="geradorsenha.css">
+</head>
+<body>
+
+    <div id="container">
+        <img src="imagens/cadeado.png" width="120px">
+        <h1 id="title">Gerador de Senhas</h1>
+
+        <div id="password_container">
+            <span id="password"></span>
+            <button id="copy">
+                <ion-icon name="copy-outline"></ion-icon>
+            </button>
+        </div>
+
+        <div id="password_item">
+            <div class="item">
+                <input type="number" id="size" name="size">
+                <label for="size">
+                    Quantidade de Caracteres
+                </label>
+            </div>
+
+            <div class="item">
+                <input type="checkbox" id="include_uppercase" name="uppercase">
+                <label for="include_uppercase">
+                    Incluir Letra Maiuscula 
+                </label>
+            </div>
+
+            <div class="item">
+                <input type="checkbox" id="include_lowercase" name="lowercase">
+                <label for="include_lowercase">
+                    Incluir Letra Minuscula 
+                </label>
+            </div>
+
+            <div class="item">
+                <input type="checkbox" id="include_number" name="number">
+                <label for="include_number">
+                    Incluir Numero 
+                </label>
+            </div>
+
+            <div class="item">
+                <input type="checkbox" id="caracter" name="include_caracter">
+                <label for="include_caracter">
+                    Incluir Caracteres
+                </label>
+            </div>
+
+            <button id="generate">Gerar Senha</button>
+
+        </div>
+    </div>
+
+<script src="geradorsenha.js">
+
+</script>
+    
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    
+
+
+</body>
+</html>

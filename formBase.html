@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="formBase.css">
+</head>
+<body>
+    <header>
+        <nav class="head">
+            <ul>
+                <li><a href="#" target="_self">Inicio</a></li>
+                <li><a href="#" target="_self">Apresentação</a></li>
+                <li><a href="#" target="_self">Utilitarios</a></li>
+                <li><a href="#" target="_self">Ferramentas</a></li>
+                <li><a href="#" target="_self">Comunicação</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="left">
+            <h2>Preencha o Formulário</h2>
+            <h3>Não deixe nenhum campo sem informação</h3>
+            <nav class="lateral">
+                <ul>
+                    <li>Contatos</li>
+                    <li>Ferramentas</li>
+                    <li>Portfólio</li>
+                    <li>Apresentação</li>
+                    <li>Manutenção</li>
+                    <li>Agradecimentos</li>
+                </ul>
+            </nav>
+        </div>
+        <div class="right">
+            <form action="#" method="post" id="formulario">
+                <h2>Cadastro de Clientes</h2>
+                <input type="text" name="nome" id="nome" placeholder="Insira o seu nome" required>
+                <input type="text" name="sobrenome" id="sobrenome" placeholder="Insira o seu sobrenome" required>
+                <input type="number" name="fone" id="fone" placeholder="Insira o seu telefone" required>
+                <input type="email" name="email" id="email" placeholder="Insira o seu e-mail" required>
+                <input type="password" autocomplete="off" name="senha" id="senha" placeholder="Insira a sua senha" required>
+                <div class="btn">
+                    <button type="submit" onclick="mudarCor()">Enviar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+    <script>
+        function mudarCor(){
+        const campos = document.querySelectorAll("#formulario input");
+
+    campos.forEach(campo => {
+    campo.style.backgroundColor = "#e0f7fa";
+    campo.style.backgroundColor = "#ea7ab5";
+        });
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+}
+main{
+    position:relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    border:2px solid #ccc;
+    border-radius:20px;
+    background-image: linear-gradient(45deg, white,blue);
+
+}
+header{
+    position:absolute;
+    top:10px;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    background-color: crimson;
+    border-radius:10px;
+    z-index: 1111;
+
+}
+.head{
+    position: relative;
+    display: flex;
+    
+}
+.head ul{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.head ul li{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:15px;
+}
+.head ul li a{
+    font-size:18px;
+    font-weight: bold;
+    text-decoration: none;
+    color:#fff;
+    margin:10px;
+}
+.left{
+    position:absolute;
+    display: flex;
+    flex-direction: column;
+    top:100px;
+    left:20px;
+    padding: 25px 45px;
+}
+.left h2{
+    font-size:45px;
+    font-weight: bold;
+    color:red;
+}
+.left h3{
+    font-weight: bold;
+    font-size:30px;
+    color:olive;
+
+}
+.left nav{
+    display: flex;
+}
+.left nav ul li{
+    list-style: none;
+    font-size:22px;
+    font-weight:bolder;
+    color:darkorange;
+    margin:10px;
+    transition:0.5s ease;
+}
+.left nav ul li:hover{
+    text-decoration: underline;
+    transform: scale(1.2);
+    cursor:pointer;
+}
+.right{
+    position:relative;
+    display: flex;
+    padding: 35px 50px;
+}
+form{
+    position:absolute;
+    top:-150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:22px;
+    width: 400px;
+    border:4px outset #ddd;
+    border-radius:20px;
+    background: #777;
+}
+form h2{
+    color:rgba(240, 9, 240, 0.947);
+    text-transform: uppercase;
+    text-align: center;
+}
+form input{
+    width:300px;
+    height: 30px;
+    outline:none;
+    border-radius:10px;
+    border:none;
+    font-size:15px;
+    color:#333;
+}
+form input:focus{
+    outline:none;
+    border:2px solid rgb(231, 12, 231);
+}
+.btn button{
+    width: 300px;
+    height: 30px;
+    outline:none;
+    border:none;
+    border-radius:10px;
+    font-size:15px;
+    color:#fff;
+    background:#333;
+    font-weight: bold;
+    cursor:pointer;
+    margin:10px;
+    transition: 0.5s ease;
+}
+.btn button:hover{
+    background:#eee;
+    color:#000;
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="LogoJAP.png" type="image/x-icon">
+    <link rel="stylesheet" href="formprof.css">
+    <title>Formulário</title>
+</head>
+<body>
+    <main>
+        
+        <h2>Preencha Corretamente o Formulário Abaixo</h2>
+        
+        
+        
+        <fieldset>
+        <form name="form_matricula" action="#" method="post">
+
+            <label>Nome Completo</label>
+            <input type="text" name="text" size="50px" required>
+
+            <label>Nome Completo do Responsável</label>
+            <input type="text" name="resp" size="50px" required>
+
+            <label>Nome da Escola de Origem</label>
+            <input type="text" name="escola" size="30px" required>
+
+            <label>Endereço do Aluno</label>
+            <input type="text" name="end" size="40px" required>
+
+            <label>CPF do Responsável</label>
+            <input type="number" name="cpf" size="30px" required>
+
+            <label>RG do Responsável</label>
+            <input type="number" name="rg" size="30px" required>
+
+            <div class="for1">
+                <label>Em que série vai estudar</label>
+                <input type="radio" name ="manhã">manhã
+                <input type="radio" name ="tarde">tarde
+                <input type="radio" name="noite">noite
+            </div>
+
+            <div class="for1">
+
+                <label>Em qual turma vai estudar</label>
+                <input type="radio" name="a">a
+                <input type="radio" name="b">b
+                <input type="radio" name="c">c
+                <input type="radio" name="d">d
+
+            </div>
+            <div class="for1">
+                <label>Qual tamanho da farda</label>
+                <input type="checkbox" value="pequena">pequena
+                <input type="checkbox" value="media">média
+                <input type="checkbox" value="grande">grande
+            </div>
+
+            <div class="for1">
+                <label>Cursou os seguintes Anos</label>
+                <input type="checkbox" value="jardim">Jardim da Infância 
+                <input type="checkbox" valu="fundamental1">Ensino Fundamental I
+                <input type="checkbox" valu="fundamental2">Ensino Fundamental II
+
+                <label>Aula de Ed.Física em qual dia</label>
+                <input list="auladia" name="dia">
+                    <datalist id="auladia">
+                        <option value="segunda">Segunda</option>
+                        <option value="terca">Terça</option>
+                        <option value="quarta">Quarta</option>
+                        <option value="quinta">Quinta</option>
+                        <option value="sexta">Sexta</option>
+                    </datalist>
+
+
+            </div>
+
+            <div class="for1">
+                <label>Qual andar vai estudar</label>
+                <input type="checkbox" value="1andar">Primeiro Andar
+                <input type="checkbox" value="2andar">Segundo Andar
+                <input type="checkbox" value="3andar">Terceiro Andar
+
+                <label>Escolha a cor da cadeira a sentar</label>
+                <input list="corlist" name="cor">
+                    <datalist id="corlist">
+                        <option value="amarelo">Amarelo</option>
+                        <option value="azul">Azul</option>
+                        <option value="verde">Verde</option>
+                        <option value="violeta">Violeta</option>
+                        <option value="marrom">Marrom</option>
+                        <option value="vermelho">Vermelho</option>
+
+                    </datalist>
+
+            </div>
+
+            <div class="for1">
+               <input type="submit" value="Enviar" class="btn" required>
+               <input type="reset" value="Apagar" class="btn" required>
+
+            </div>
+
+        </form>
+        </fieldset>
+    </main>
+</body>
+</html>

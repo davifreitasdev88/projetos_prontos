@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Color Painel</title>
+    <link rel="stylesheet" href="changecolor.css">
+</head>
+<body>
+    <div class="container">
+      <h2 id="txt">Login</h2>
+        <div class="box">
+            <input type="email" placeholder="Digite o email">
+        </div>
+        <div class="box">
+            <input type="password" placeholder="Digite a senha">
+        </div>
+        <div class="box">
+            <input type="submit" value="Login" id="btn" onclick="alert('Você clicou no botão');">
+        </div>
+        <div class="grupo">
+            <div id="circle1"></div>
+            <div id="circle2"></div>
+            <div id="circle3"></div>
+        </div>
+    </div>
+    <div class="color">
+        <span onclick="changeColor('#1dd1a1')" style="--clr:#1dd1a1;"></span>
+        <span onclick="changeColor('#ff6b6b')" style="--clr:#ff6b6b;"></span>
+        <span onclick="changeColor('#2e86de')" style="--clr:#2e86de;"></span>
+        <span onclick="changeColor('#f368e0')" style="--clr:#f368e0;"></span>
+        <span onclick="changeColor('#ff9f43')" style="--clr:#ff9f43;"></span>
+        <span onclick="changeColor('#A8ED26')" style="--clr:#A8ED26;"></span>
+        <span onclick="changeColor('#EDD626')" style="--clr:#EDD626;"></span>
+    </div>
+
+    <script>
+        let btn = document.getElementById('btn');
+        let txt = document.getElementById('txt');
+        let circle1 = document.getElementById('circle1');
+        let circle2 = document.getElementById('circle2');
+        let circle3 = document.getElementById('circle3');
+        function changeColor(color){
+            document.body.style.background = color;
+            btn.style.background = color;
+            txt.style.borderColor = color;
+            circle1.style.background = color;
+            circle2.style.background = color;
+            circle3.style.background = color;
+        }
+    </script>
+
+
+</body>
+</html>
